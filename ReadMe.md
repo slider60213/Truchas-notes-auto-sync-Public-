@@ -1,5 +1,15 @@
 # 1. Truchas Lab Research Showcase
 
+## Development Journey (2026)
+
+Each solution revealed a new engineering challenge, shaping the next stage of development.
+
+- **LEGACY SYSTEM MODERNIZATION:** The original CFD solver depended on an aging 32-bit laboratory environment and legacy software libraries. I migrated Truchas 2.0.0 to a 64-bit Windows Subsystem for Linux (WSL) and LXD environment, making it usable on modern personal computers.
+- **USER ACCESSIBILITY:** The new environment solved portability but introduced a steep installation and operating learning curve. I developed the initial Truchas Slider GUI to simplify environment setup, simulation configuration, execution, and post-processing.
+- **SOURCE CODE MODERNIZATION:** The laboratory's main DBM-enabled solver, v2.5.3, still depended on the original 32-bit environment. I independently ported it to 64-bit and verified that the source code could be modified and recompiled. This was the last major solver milestone of my manual development phase.
+- **AI-DRIVEN ADAPTATION:** In October 2026, an AI coding agent rapidly surpassed the progress I had made over six months. I adapted my workflow to AI-assisted engineering, retaining responsibility for problem definition, design decisions, and verification. This led to the next-generation [Truchas Slider](https://github.com/slider60213/Truchas-Slider), [Price Slider](https://github.com/slider60213/PriceSlider), [Icon Slider](https://github.com/slider60213/Icon-Slider), the DBM_MS3 and LANL_MS3 research builds, and a series of numerical benchmark cases. Validation of the newer research builds remains ongoing.
+
+
 ## 1.1. SLIDER LANL MS3 (Android App for CFD)
 
 *  [👉 Try it]([https://youtu.be/2wgxBXZuq6M](https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Slider_LANL_MS3))  
