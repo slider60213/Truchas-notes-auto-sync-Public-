@@ -4,6 +4,21 @@
 
 Each solution revealed a new engineering challenge, shaping the next stage of development.
 
+```mermaid
+flowchart TD
+    S1["1. LEGACY MODERNIZATION<br/>C: Aging 32-bit solver<br/>A: Port to WSL + LXD<br/>R: Truchas 2.0.0 (64-bit)"]
+    S2["2. USER ACCESSIBILITY<br/>C: Complex setup and operation<br/>A: Build an integrated GUI<br/>R: First Truchas Slider"]
+    S3["3. SOURCE CODE MODERNIZATION<br/>C: DBM v2.5.3 still 32-bit<br/>A: Port and recompile DBM<br/>R: Editable 64-bit DBM solver"]
+    S4["4. AI-DRIVEN ADAPTATION<br/>C: AI surpassed six months of work<br/>A: Adopt AI-assisted engineering<br/>R: Slider products, MS3 builds and benchmarks"]
+    S1 --> S2 --> S3 --> S4
+    classDef manual fill:#e7eff8,stroke:#52769d,color:#172b42,stroke-width:1.5px
+    classDef ai fill:#fff0d9,stroke:#ba7820,color:#422900,stroke-width:2px
+    class S1,S2,S3 manual
+    class S4 ai
+```
+
+*C = Challenge · A = Action · R = Result*
+
 - **LEGACY SYSTEM MODERNIZATION:** The original CFD solver depended on an aging 32-bit laboratory environment and legacy software libraries. I migrated Truchas 2.0.0 to a 64-bit Windows Subsystem for Linux (WSL) and LXD environment, making it usable on modern personal computers.
 - **USER ACCESSIBILITY:** The new environment solved portability but introduced a steep installation and operating learning curve. I developed the initial Truchas Slider GUI to simplify environment setup, simulation configuration, execution, and post-processing.
 - **SOURCE CODE MODERNIZATION:** The laboratory's main DBM-enabled solver, v2.5.3, still depended on the original 32-bit environment. I independently ported it to 64-bit and verified that the source code could be modified and recompiled. This was the last major solver milestone of my manual development phase.
