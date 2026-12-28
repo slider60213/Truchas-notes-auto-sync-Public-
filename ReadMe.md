@@ -1,5 +1,9 @@
 # 1. Truchas Lab Research Showcase
 
+![CFD showcase: Guishan Island landslide tsunami, buoy-wave interaction, and Guandu Bridge local scour](pics/cfd-journey-v2.gif)
+
+Guishan Island landslide tsunami · Buoy-wave interaction · Guandu Bridge local scour (independent numerical simulations).
+
 ## Development Journey (2026)
 
 Each solution revealed a new engineering challenge, shaping the next stage of development.
